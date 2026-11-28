@@ -28,6 +28,7 @@ import {
   ContactUsPage, AccountDeletion, DriverTermsPolicy, DriverPrivacyPolicy
 } from './policies.jsx';
 import { LiveTrackingWebPage } from './track.jsx';
+import { PropertySharePage } from './PropertySharePage.jsx';
 import { EnquiryForm, ApplicationForm } from './enquiry.jsx';
 import { SEO } from './seo.jsx';
 import { VERIFIED_SERVICES, ALL_VERIFIED_SERVICES } from './serviceData.js';
@@ -1187,6 +1188,9 @@ function App() {
           <Route path="/track" element={<LiveTrackingWebPage />} />
           <Route path="/track/:token" element={<LiveTrackingWebPage />} />
           <Route path="/track/:token/*" element={<LiveTrackingWebPage />} />
+
+          {/* Public Property Details (Deep Link Web Fallback) */}
+          <Route path="/property/:id" element={<PropertySharePage />} />
 
           {/* 404 Error Route */}
           <Route

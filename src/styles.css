@@ -3117,3 +3117,114 @@ img {
     justify-content: center;
   }
 }
+
+
+/* ==========================================================================
+   Enhanced Privacy Policy Layout & Table of Contents
+   ========================================================================== */
+
+.policy h2 {
+  scroll-margin-top: 96px;
+}
+
+.policyMetaBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  background: #F8FAFD;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  font-size: 13.5px;
+  color: var(--slate-body);
+}
+
+.policyMetaBar b {
+  color: var(--deep-navy);
+}
+
+.policyToc {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  margin-bottom: 24px;
+}
+
+.policyToc h3 {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--deep-navy);
+}
+
+.policyTocGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px 14px;
+}
+
+.policyTocGrid a {
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--primary-blue);
+  line-height: 1.4;
+}
+
+.policyTocGrid a:hover {
+  text-decoration: underline;
+}
+
+.policyDeleteCallout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  border-radius: var(--radius-md);
+}
+
+.policyDeleteCallout b {
+  display: block;
+  font-size: 15px;
+  color: #9A3412;
+  margin-bottom: 4px;
+}
+
+.policyDeleteCallout p {
+  margin: 0;
+  font-size: 13.5px;
+  color: #7C2D12;
+  line-height: 1.5;
+  max-width: 560px;
+}
+
+.policyCalloutBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #C2410C;
+  color: #FFFFFF !important;
+  font-size: 13.5px;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+.policyCalloutBtn:hover {
+  background: #9A3412;
+}
+
+@media (max-width: 480px) {
+  .policyTocGrid {
+    grid-template-columns: 1fr;
+  }
+}
