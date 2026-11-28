@@ -119,7 +119,7 @@ export function PrivacyPolicy() {
           How we handle <em>your information.</em>
         </>
       }
-      intro="Comprehensive Privacy Policy for the MWAY Customer App (com.consapp.consapp) and official website (https://www.mwayjnconsultancy.in), operated by JN Consultancy Services."
+      intro="Comprehensive Privacy Policy for the MWAY Customer App and official website (https://www.mwayjnconsultancy.in), operated by JN Consultancy Services."
       seoTitle="Privacy Policy | MWAY"
       seoDesc="Read the full MWAY Privacy Policy covering travels, admissions, real estate, jobs, cars, banking consultancy inquiries, WhatsApp OTP, Firebase, Razorpay, DPDP Act 2023 compliance, and account deletion."
       canonical="https://www.mwayjnconsultancy.in/privacy-policy"
@@ -155,7 +155,7 @@ export function PrivacyPolicy() {
 
       <h2 id="sec-1">1. Introduction and Scope</h2>
       <p>
-        This Privacy Policy explains how <b>JN Consultancy Services</b> (&ldquo;MWAY&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) collects, uses, stores, shares, and protects personal information when you use the <b>MWAY mobile application</b> (<code>com.consapp.consapp</code>) and our official website (<code>https://www.mwayjnconsultancy.in</code>).
+        This Privacy Policy explains how <b>JN Consultancy Services</b> (&ldquo;MWAY&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) collects, uses, stores, shares, and protects personal information when you use the <b>MWAY Customer App</b> and our official website (<code>https://www.mwayjnconsultancy.in</code>).
       </p>
       <p>
         It applies to customers, property buyers, sellers, brokers, job applicants, employers, students/applicants, and website visitors. Independent drivers and fleet owners operating through the <b>MWAY-D</b> app are governed by our dedicated{' '}
@@ -756,7 +756,7 @@ export function DriverPrivacyPolicy() {
           Driver Privacy & <em>Data Protection.</em>
         </>
       }
-      intro="Comprehensive Driver & Fleet Partner Privacy Policy for the MWAY-D application (com.cons.driver.cons_driver), operated by JN Consultancy Services."
+      intro="Comprehensive Driver & Fleet Partner Privacy Policy for the MWAY Driver App (MWAY-D), operated by JN Consultancy Services."
       seoTitle="Driver Partner Privacy Policy | MWAY-D Platform"
       seoDesc="Read how MWAY-D collects and protects driver & fleet identity, KYC documents, foreground and background GPS telemetry, WhatsApp OTP auth, AES-256-GCM bank details, Razorpay commission settlements, and deletion requests."
       canonical="https://www.mwayjnconsultancy.in/driver-privacy"
@@ -791,7 +791,7 @@ export function DriverPrivacyPolicy() {
 
       <h2 id="dsec-1">1. Introduction and Scope (MWAY-D)</h2>
       <p>
-        This Driver Privacy Policy applies to independent driver partners, fleet owners registering multiple vehicles and drivers, and onboarding applicants using the <b>MWAY-D mobile app</b> (<code>com.cons.driver.cons_driver</code>). Customer app data practices are described in our general{' '}
+        This Driver Privacy Policy applies to independent driver partners, fleet owners registering multiple vehicles and drivers, and onboarding applicants using the <b>MWAY Driver App</b> (MWAY-D). Customer app data practices are described in our general{' '}
         <Link to="/privacy-policy">MWAY Privacy Policy</Link>.
       </p>
 
