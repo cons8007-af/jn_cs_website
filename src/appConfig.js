@@ -41,7 +41,7 @@ export const APP_CONFIG = {
   packageSize: '~25 MB',
   developerName: 'JN Consultancy Services',
   contactPhone: '+91 93846 11201',
-  contactEmail: 'support@mwayjnconsultancy.in',
+  contactEmail: 'jnconsultancy26@gmail.com',
   officeLocation: 'Perambalur, Tamil Nadu, India'
 };
 
