@@ -40,7 +40,7 @@ export const APP_CONFIG = {
   minAndroidVersion: 'Android 8.0 (Oreo) or higher',
   packageSize: '~25 MB',
   developerName: 'JN Consultancy Services',
-  contactPhone: '+91 96777 96891',
+  contactPhone: '+91 93846 11201',
   contactEmail: 'support@mwayjnconsultancy.in',
   officeLocation: 'Perambalur, Tamil Nadu, India'
 };

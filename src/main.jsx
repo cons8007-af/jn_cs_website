@@ -975,7 +975,7 @@ function Contact() {
     <>
       <SEO
         title="Contact MWAY | Office Location & Phone in Perambalur"
-        description="Get in touch with MWAY. Office: Shop No-9, C-Block, 5Star Complex, Opposite New Bus Stand, Perambalur. Call +91 96777 96891 or email jnconsultancy26@gmail.com."
+        description="Get in touch with MWAY. Office: Shop No-9, C-Block, 5Star Complex, Opposite New Bus Stand, Perambalur. Call +91 93846 11201 or email jnconsultancy26@gmail.com."
         canonical="https://mway.in/contact"
         schema={contactSchema}
       />

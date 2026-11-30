@@ -21,7 +21,7 @@ import { SEO } from './seo.jsx';
 export const CONTACT = {
   phone: '9384611201',
   altPhone: '8695556550',
-  officePhone: '9677796891',
+  officePhone: '9384611201',
   email: 'jnconsultancy26@gmail.com',
   office:
     'Shop No-9, C-Block, 5Star Complex, Opposite New Bus Stand, Perambalur - 621212, Tamil Nadu, India.'
@@ -69,9 +69,11 @@ function ContactBlock() {
       <a href={'tel:+91' + CONTACT.phone}>
         <Phone aria-hidden="true" /> +91 {CONTACT.phone}
       </a>
-      <a href={'tel:+91' + CONTACT.officePhone}>
-        <Phone aria-hidden="true" /> +91 {CONTACT.officePhone}
-      </a>
+      {CONTACT.officePhone && CONTACT.officePhone !== CONTACT.phone && (
+        <a href={'tel:+91' + CONTACT.officePhone}>
+          <Phone aria-hidden="true" /> +91 {CONTACT.officePhone}
+        </a>
+      )}
       <a href={'tel:+91' + CONTACT.altPhone}>
         <Phone aria-hidden="true" /> +91 {CONTACT.altPhone} (WhatsApp / Support)
       </a>
