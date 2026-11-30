@@ -24,10 +24,9 @@ export const APP_CONFIG = {
 
   /**
    * Official Google Play Store listing URL.
-   * Default: '' (Pre-release / Review mode -> Shows "Coming Soon" and disabled button).
-   * Official target once published: 'https://play.google.com/store/apps/details?id=com.cons.mway'
+   * Active listing: 'https://play.google.com/store/apps/details?id=com.consapp.consapp'
    */
-  playStoreUrl: '',
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.consapp.consapp',
 
   /**
    * Optional Apple App Store listing URL (for future iOS release).

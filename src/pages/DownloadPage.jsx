@@ -1,10 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Smartphone,
   ShieldCheck,
-  CheckCircle2,
-  Clock,
   ArrowRight,
   Car,
   GraduationCap,
@@ -20,7 +18,7 @@ import {
   Check
 } from 'lucide-react';
 import mwayLogo from '../assets/mway-logo.png';
-import { APP_CONFIG, getPlayStoreUrl, isAppPublished } from '../appConfig.js';
+import { APP_CONFIG, getPlayStoreUrl } from '../appConfig.js';
 import { SEO } from '../seo.jsx';
 
 /**
@@ -85,15 +83,8 @@ function GooglePlayIcon({ disabled = false, size = 26 }) {
 }
 
 export function DownloadPage() {
-  const [playStoreUrl, setPlayStoreUrl] = useState(null);
-  const [isPublished, setIsPublished] = useState(false);
+  const playStoreUrl = getPlayStoreUrl() || APP_CONFIG.playStoreUrl;
   const [copied, setCopied] = useState(false);
-
-  useEffect(() => {
-    const url = getPlayStoreUrl();
-    setPlayStoreUrl(url);
-    setIsPublished(Boolean(url));
-  }, []);
 
   const handleCopyLink = () => {
     try {
@@ -188,77 +179,29 @@ export function DownloadPage() {
               <div className="downloadCardInner">
                 {/* Status Pill */}
                 <div className="downloadStatusRow">
-                  {isPublished ? (
-                    <span className="downloadStatusBadge live">
-                      <span className="statusDot live" />
-                      AVAILABLE ON GOOGLE PLAY
-                    </span>
-                  ) : (
-                    <span className="downloadStatusBadge comingSoon">
-                      <Clock size={13} className="statusClock" />
-                      COMING SOON TO GOOGLE PLAY
-                    </span>
-                  )}
+                  <span className="downloadStatusBadge live">
+                    <span className="statusDot live" />
+                    AVAILABLE ON GOOGLE PLAY
+                  </span>
                   <span className="downloadPlatformTag">Android OS</span>
                 </div>
 
                 {/* Primary Action Button */}
                 <div className="downloadButtonContainer">
-                  {isPublished && playStoreUrl ? (
-                    <a
-                      href={playStoreUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="googlePlayActionBtn active"
-                      aria-label="Download MWAY on Google Play Store"
-                    >
-                      <GooglePlayIcon disabled={false} size={28} />
-                      <div className="googlePlayBtnText">
-                        <span className="btnSubText">GET IT ON</span>
-                        <span className="btnMainText">Google Play</span>
-                      </div>
-                      <ArrowRight size={18} className="btnArrow" />
-                    </a>
-                  ) : (
-                    <div
-                      className="googlePlayActionBtn disabled"
-                      role="button"
-                      tabIndex={-1}
-                      aria-disabled="true"
-                      title="The MWAY app is currently in pre-release and awaiting Google Play Store approval."
-                    >
-                      <GooglePlayIcon disabled={true} size={28} />
-                      <div className="googlePlayBtnText">
-                        <span className="btnSubText">COMING SOON ON</span>
-                        <span className="btnMainText">Google Play</span>
-                      </div>
-                      <Clock size={16} className="btnClock" />
+                  <a
+                    href={playStoreUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="googlePlayActionBtn active"
+                    aria-label="Download on Google Play"
+                  >
+                    <GooglePlayIcon disabled={false} size={28} />
+                    <div className="googlePlayBtnText">
+                      <span className="btnMainText">Download on Google Play</span>
                     </div>
-                  )}
+                    <ArrowRight size={18} className="btnArrow" />
+                  </a>
                 </div>
-
-                {/* Status Explanation Callout */}
-                {isPublished ? (
-                  <div className="downloadNoticeBox live">
-                    <CheckCircle2 size={16} className="noticeIcon live" />
-                    <p>
-                      Official release ready. Tap the Google Play button above to download 
-                      and install the verified MWAY app directly from Google.
-                    </p>
-                  </div>
-                ) : (
-                  <div className="downloadNoticeBox comingSoon">
-                    <ShieldCheck size={18} className="noticeIcon comingSoon" />
-                    <div className="noticeText">
-                      <strong>Pre-Release Verification Notice</strong>
-                      <p>
-                        The MWAY mobile app is currently undergoing official verification on the Google Play Store. 
-                        This permanent link (<code>mwayjnconsultancy.in/download</code>) printed on our brochures 
-                        and QR codes will activate automatically the moment the app is live.
-                      </p>
-                    </div>
-                  </div>
-                )}
 
                 {/* Permanent Brochure Guarantee */}
                 <div className="downloadPermanentGuarantee">
